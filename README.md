@@ -12,13 +12,15 @@ Where does an online store's purchase funnel lose customers, who is hit hardest,
 2. **New visitors convert 4.5× lower than returning visitors** (0.67% vs. 3.03% of sessions) and make up 71% of all sessions. The gap is significant after Benjamini–Hochberg correction. Device and country show no significant difference.
 3. **Holiday shoppers rarely return.** December new-user cohorts come back in week 1 about half as often as November cohorts.
 4. **Shopping spans multiple sessions.** 46% of checkouts follow a cart built in an earlier session, so a session-level funnel undercounts conversion. `begin_checkout` and `add_shipping_info` also fire together, so the real funnel has 5 steps, not 6.
+5. **Revenue tracking breaks from Jan 26:** purchases continue at normal levels, but recorded revenue drops to near zero. Those days are excluded from average order value.
 
 ## Recommendation
 
 Run an A/B test that shows shipping cost and estimated delivery date on product pages for new visitors.
 - **Primary metric:** add-to-cart rate among new users who view a product
 - **Guardrails:** purchase rate, revenue per session, average order value
-- **Design:** randomize by user; size and duration from a power analysis (see notebook, section 6); run outside the late-November to mid-January holiday window
+- **Design:** randomize by user; a power analysis shows about 7,900 users per arm (about 5 weeks) to detect a 10% relative lift on a 17.0% baseline; run outside the late-November to mid-January holiday window
+- **Value:** up to about $3,800 per month in extra revenue if the lift carries through to purchases (an upper bound)
 
 ## Repository
 

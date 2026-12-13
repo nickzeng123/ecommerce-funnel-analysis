@@ -1,0 +1,20 @@
+segment_type,segment_value,sessions,view_item,add_to_cart,begin_checkout,purchase
+country,United States,158155,33921,6746,4898,2117
+country,India,33769,7264,1391,1003,449
+country,Canada,26824,5852,1185,863,390
+country,United Kingdom,11327,2400,468,332,151
+country,France,7162,1493,291,212,102
+country,Spain,6667,1388,282,230,99
+country,Germany,6393,1247,234,187,81
+country,China,6258,1344,279,184,80
+device,desktop,208942,44819,8790,6392,2749
+device,mobile,143185,30501,6077,4474,1995
+device,tablet,8002,1700,321,240,104
+medium,organic,122841,25740,4735,3411,1347
+medium,(none),83459,17678,3512,2515,1079
+medium,referral,63524,14090,2922,2203,1056
+medium,<Other>,52058,10589,1983,1383,506
+medium,(data deleted),22629,5755,1471,1203,707
+medium,cpc,15618,3168,565,391,153
+user_type,new,257400,50963,8682,5841,1736
+user_type,returning,102729,26057,6506,5265,3112
